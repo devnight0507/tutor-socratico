@@ -111,7 +111,7 @@ export default function AlunoPage() {
   return (
     <div className="min-h-screen flex">
       {/* Sidebar */}
-      <div className="w-64 bg-slate-900/50 border-r border-slate-700/50 p-4 flex flex-col">
+      <div className="w-64 bg-slate-900/50 border-r border-slate-700/50 p-4 flex flex-col sticky top-0 h-screen overflow-y-auto">
         <Link href="/" className="flex items-center gap-2 mb-8 px-2">
           <div className="w-8 h-8 rounded-lg bg-indigo-500 flex items-center justify-center text-sm">
             🎓
